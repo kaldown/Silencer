@@ -14,6 +14,7 @@ Other addons:
 - [CraftLib](https://www.curseforge.com/wow/addons/craftlib) - Recipe database
 - [PickMe](https://www.curseforge.com/wow/addons/pickme) - LFG listing browser
 - [EyesOnMe](https://www.curseforge.com/wow/addons/eyesonme) - PvP targeting awareness
+- [Silencer Forever](https://www.curseforge.com/wow/addons/silencer-forever) - Whisper gatekeeper (Forever)
 
 Whisper gatekeeper for World of Warcraft Classic. Set a keyword, and Silencer intercepts all incoming whispers - matching ones go to a review queue for quick invite, everything else is silenced.
 
